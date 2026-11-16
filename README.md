@@ -6,6 +6,8 @@
 [![Dataset downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2FInternRobotics%2FSynthVerse&query=%24.downloads&label=Dataset&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/datasets/InternRobotics/SynthVerse)
 [![Benchmark downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2FInternRobotics%2FSynthVerse-Benchmark&query=%24.downloads&label=Benchmark&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/datasets/InternRobotics/SynthVerse-Benchmark)
 
+### Update
+[GameRealm](https://weiguangzhao.github.io/GameRealm/), our latest synthetic dataset, is coming!
 
 ### Roadmap
 
